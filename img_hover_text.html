@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .image{
+            position: relative;
+            height: 400px;
+            width: 500px;
+            background-color: pink;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        
+        .img-1{
+            display: block;
+            height: 100%;
+            width: 100%;
+        }
+        
+        .img-overlay{
+            position: absolute;
+            height: 98%;
+            width: 98%;
+            background: rgba(29, 29, 29, 0.445);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            opacity: 0;
+            transition: opacity .80s;
+        }
+        
+        .img-overlay:hover{
+            opacity: 1;
+        }
+        
+        h2{
+            font-size: 2em;
+        }
+        
+        p{
+            font-size: 1.5em;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <div class="image">
+        <img src="img/cat_img01.jpg" alt="" class="img-1">
+        <div class="img-overlay">
+            <h2>sample text here</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur, error.</p>
+        </div>
+    </div>
+</body>
+</html>

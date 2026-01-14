@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgb(241, 175, 175);
+        }
+        
+        .div1 {
+            height: 500px;
+            width: 400px;
+            background-color: rgb(245, 245, 154);
+        }
+        
+        .div2 {
+            background-color: rgba(107, 161, 241, 0.575);
+            height: 250px;
+            width: 500px;
+            position: absolute;
+            left: 750px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            animation: divchange 2s ease-in-out .5s forwards;
+        }
+        
+        @keyframes divchange {
+            0% {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+        
+            100% {
+                transform: translateX(0) ;
+                opacity: 3;
+            }
+        }
+        
+        h1 {
+            font-size: 3em;
+            background: #8b8a8a81;
+            color: #fcfcfa;
+        }
+        
+        p {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode';
+            color: #fcfcfa;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="div1"></div>
+        <div class="div2">
+            <h1>Hello World!</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus exercitationem vel reiciendis eum vero, accusamus harum laudantium quo. Ducimus, voluptates?</p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    top: 10px;
+    left: 50px;
+    width: 90%;
+    height: 50px;
+    font-size: 40px;
+    text-align: center;
+    position: absolute;
+    color: rgb(110, 80, 5);
+    text-decoration: 1.9px underline black;
+    background-color: rgba(194, 125, 125, 0.705);
+}
+
+.main{
+    top: 70px;
+    left: 70px;
+    right: 70px;
+    width: 1200px;
+    height: 400px;
+    display: flex;
+    border: 2px solid;
+    position: absolute;
+    align-items: center;
+    background-color: beige;
+    justify-content: space-evenly;
+}
+.box1{
+    height: 200px;
+    width: 200px;
+    background-color: aquamarine;
+    border:2px solid;
+    display: inline-block;
+    font-size: 20px;
+    transition: all 1s ease-in 0s;
+}
+
+.box2{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(67, 187, 235);
+    border:2px solid;
+    display: inline-block;
+    font-size: 20px;
+}
+
+.box3{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(91, 79, 196);
+    border:2px solid;
+    display: inline-block;
+    font-size: 20px;
+}
+
+.box4{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(238, 165, 245);
+    border:2px solid;
+    display: inline-block;
+    font-size: 20px;
+    transition: all 2s ease-in 0.2s;
+}
+
+.box1:hover{
+    background-color: rgba(33, 105, 66, 0.842);
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: rgba(224, 160, 20, 0.753);
+    text-transform: capitalize;
+    border-radius: 2px solid rgba(85, 66, 3, 0.938);
+}
+
+.box2:active{
+    background-color: rgba(109, 14, 109, 0.774);
+    text-align: center;
+    font-size: 30px;
+    color: antiquewhite;
+}
+
+.box3:hover{
+    transform: rotate(90deg);
+    font-size: 30px;
+    color: rgb(196, 192, 248);
+}
+
+.box4:hover{
+    transform: scale(1.5,1.5);
+}
+
+

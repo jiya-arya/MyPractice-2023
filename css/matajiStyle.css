@@ -1,0 +1,11 @@
+.bg {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    background: conic-gradient(from -120deg at 50%,
+            #ff987f 30%,
+            #e6c1a7 50%,
+            #dcebeb 70%,
+            #ffffff 100,
+        );
+}

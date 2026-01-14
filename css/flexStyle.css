@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+}
+
+h1 {
+    height: 50px;
+    width: 500px;
+    margin-left: 450px;
+    background-color: rgb(238, 161, 197);
+    text-align: center;
+    border: 3px solid;
+    border-radius: 2px;
+    margin-top: 2px;
+    text-decoration: underline wavy rgb(90, 14, 167);
+
+}
+
+.outter {
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    height: 500px;
+    margin: 5%;
+    background-color: rgb(236, 205, 210);
+    text-align: center;
+    margin-top: 10px;
+    width: 90%;
+    border: 3px solid black;
+    border-radius: 2px;
+    align-items:center;
+    /* align-content: center; */
+}
+
+.box {
+    width: 125px;
+    height: 125px;
+    font-size: 30px;
+    color: burlywood;
+    display: inline-block;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.box1 {
+    background-color: blueviolet;
+}
+
+.box2 {
+    background-color: rgb(119, 51, 2);
+}
+
+.box3 {
+    background-color: coral;
+}
+
+.box4 {
+    background-color: darkgoldenrod;
+}
+
+.box5 {
+    background-color: yellowgreen;
+}
+
+.box6 {
+    background-color: rgb(89, 55, 240);
+}
+
+.box7 {
+    background-color: rgb(35, 48, 9);
+}
+
+.box8 {
+    background-color: rgb(31, 63, 247);
+}
+
+.box9 {
+    background-color: rgb(141, 122, 16);
+}
+
+.box10 {
+    background-color: rgb(143, 76, 87);
+}
+
+.box11 {
+    background-color: rgb(123, 122, 175);
+}
+
+.box12 {
+    background-color: rgb(75, 136, 99);
+}
